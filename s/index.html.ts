@@ -33,6 +33,7 @@ export default template(async basic => {
 			<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 			<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;400;500;700;800&display=swap" rel="stylesheet">
 			<title>omni-clip</title>
+			<script src="/nse-bridge.js"></script>
 		`,
 		body: html`
 			<div class="loading-page-indicator">
